@@ -1,0 +1,1 @@
+export async function runAdd(interaction){await interaction.reply('Usuário adicionado.');}

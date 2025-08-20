@@ -1,0 +1,1 @@
+export async function runReopen(interaction){await interaction.reply('Ticket reaberto.');}

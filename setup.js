@@ -1,0 +1,1 @@
+export async function runSetup(interaction){await interaction.reply('Painel de tickets criado.');}

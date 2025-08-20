@@ -1,0 +1,1 @@
+export async function runClose(interaction){await interaction.reply('Ticket fechado.');}

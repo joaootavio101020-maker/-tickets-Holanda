@@ -1,0 +1,1 @@
+export async function logToChannel(){console.log('log');}
